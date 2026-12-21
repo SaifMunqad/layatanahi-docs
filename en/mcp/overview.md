@@ -47,7 +47,7 @@ AI client
 BusinessApiServer
    ├── products tool  ─┐
    ├── stock tool      │
-   ├── purchases tool  ├──► BusinessApiReadService ──► business data
+   ├── purchases tool  ├──► TradeApiReadService ──► business data
    ├── orders tool     │
    └── sales tool     ─┘
    ▲
